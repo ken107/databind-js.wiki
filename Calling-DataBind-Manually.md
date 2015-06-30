@@ -5,7 +5,7 @@ $(document).ready(function() {
 })
 ```
 
-You can disable auto-binding `dataBinder.autoBind = false` and call dataBind manually.  The method signature is:
+You can disable auto-binding `dataBinder.autoBind = false` and call dataBind manually:
 ```javascript
 $(elem).dataBind(data, context);
 ```
