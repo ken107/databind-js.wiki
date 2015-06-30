@@ -1,5 +1,6 @@
 Welcome to the kenna-js wiki!
 
-[Advanced DataBinder Functions](Advanced)
-[Reusable View Components](ViewComponents)
-
+* (Reusable-View-Components)
+* (Defining-Custom-Directives)
+* (Changing-the-names-of-binding-directives)
+* (Calling-DataBind-Manually)
