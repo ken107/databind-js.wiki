@@ -15,6 +15,3 @@ dataBinder.onDataBinding = function(node) {
 	if (expr) node.setAttribute("bind-repeater-i", expr + " ? 1 : 0");
 };
 ```
-Here's the TodoList example completely using custom directives:
-
-http://rawgit.com/ken107/kenna-js/master/examples/todolist3/todo.html
