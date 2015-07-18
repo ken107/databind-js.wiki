@@ -1,12 +1,10 @@
 By default the dataBinder auto-binds the entire document as soon as it is ready, by calling:
 ```javascript
-$(document).ready(function() {
-	$(document.body).dataBind(window);
-})
+dataBinder.dataBind(document.body, window);
 ```
 
-You can disable auto-binding `dataBinder.autoBind = false` and call dataBind manually:
+You can disable auto-binding with `dataBinder.autoBind = false` and call dataBind manually:
 ```javascript
-$(elem).dataBind(context);
+dataBinder.dataBind(elem, context);
 ```
-where _context_ contains your data sources and is the value of `this` in your binding expressions.
+where _context_ is the value of `this` in your binding expressions, and contains your data binding sources.
