@@ -1,0 +1,22 @@
+Instantiate a view (component) and insert into the current document.
+```html
+<div>
+	<div bind-view="Greeting" bind-param-name="#myName"></div>
+</div>
+```
+
+The inner div will be replaced by the view named _Greeting_.  Declare your views with the global `dataBinder` object:
+```javascript
+dataBinder.views = {
+	Greeting: {
+		template: createElement("<div bind-event-click='this.close()'>{{#greet+this.toTitleCase(#name)}}</div>"),
+		controller: function(elem) {
+			this.greet = "Hello, ";
+			this.toTitleCase = function(text) {...};
+			this.close = function() {elem.style.display = "none"};
+		}
+	}
+}
+```
+
+You use the bind-param directive to pass data into your view.  These params actually become properties of `this`, so you can bind to them as `#name` and refer to them in your controller as `this.name`.
