@@ -7,7 +7,7 @@
 6. [bind-view & bind-param](bind-view)
 
 ### Customization
-* [change names of directives](change-names-of-binding-directives)
+* [change names of directives](change-names-of-directives)
 * [define custom directives](define-custom-directives)
 * [call databind manually](call-databind-manually)
 
