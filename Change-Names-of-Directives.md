@@ -1,1 +1,0 @@
-If you wish, the names of the binding directives can be changed via `dataBinder.directives`.
