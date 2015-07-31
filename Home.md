@@ -7,11 +7,11 @@
 6. [bind-view & bind-param](bind-view)
 
 ### Customization
-* [change names of directives](Changing-the-names-of-binding-directives)
-* [define custom directives](Defining-Custom-Directives)
-* [call databind manually](Calling-DataBind-Manually)
+* [change names of directives](change-names-of-binding-directives)
+* [define custom directives](define-custom-directives)
+* [call databind manually](call-databind-manually)
 
 ### Examples
-* [basic todo list](http://rawgit.com/ken107/kenna-js/master/examples/todolist/todo.html)
-* [customized todo list](http://rawgit.com/ken107/kenna-js/master/examples/todolist3/todo.html)
-* [componentized todo list](http://rawgit.com/ken107/kenna-js/master/examples/todolist2/todo.html)
+* [basic todo list](http://rawgit.com/ken107/databind-js/master/examples/todolist/todo.html)
+* [customized todo list](http://rawgit.com/ken107/databind-js/master/examples/todolist3/todo.html)
+* [componentized todo list](http://rawgit.com/ken107/databind-js/master/examples/todolist2/todo.html)
