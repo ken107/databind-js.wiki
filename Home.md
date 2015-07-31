@@ -1,4 +1,4 @@
-### Binding Directives
+### Directives
 1. [bind text](bind-text)
 2. [bind-repeater](bind-repeater)
 3. [bind-statement](bind-statement)
