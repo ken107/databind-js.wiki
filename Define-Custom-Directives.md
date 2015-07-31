@@ -16,6 +16,4 @@ dataBinder.onDataBinding = function(node) {
 	if (expr) node.setAttribute("bind-statement-set-transform", "window.setTransform(thisElem, " + expr + ")");
 };
 ```
-For a full-fledged example, see the source of this TodoList:
-
-https://rawgit.com/ken107/kenna-js/master/examples/todolist3/todo.html
+See the "customized todolist" example.
