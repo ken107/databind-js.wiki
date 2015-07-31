@@ -1,4 +1,4 @@
-Define a variable whose value is that of another expression.
+Define a variable whose value is bound to an expression.
 ```html
 <div bind-repeater-i="#todos.length"
 	bind-var-item="#todos[#i]"
