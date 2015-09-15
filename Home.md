@@ -15,4 +15,4 @@
 * [basic todo list](http://rawgit.com/ken107/databind-js/master/examples/todolist/todo.html)
 * [customized todo list](http://rawgit.com/ken107/databind-js/master/examples/todolist3/todo.html)
 * [componentized todo list](http://rawgit.com/ken107/databind-js/master/examples/todolist2/todo.html)
-* [more cool examples](http://github.com/ken107/shared-viewmodel)
+* [more cool examples](http://github.com/ken107/push-model)
