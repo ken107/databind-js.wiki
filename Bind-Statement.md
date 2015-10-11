@@ -1,5 +1,6 @@
-Use this directive to manipulate the DOM when your data changes.  For example:
+A __binding statement__ is a JavaScript statement that contains one or more __binding sources__.  A binding statement is evaluated once immediately, and then reevaluated whenever there is a change to the data referenced by its binding sources.
 
+The binding statement is typically used for dynamic DOM manipulation.
 ```html
 <!-- set visibility -->
 <div bind-statement-1="thisElem.style.display = (#x ? 'block' : 'none')"></div>
@@ -16,14 +17,8 @@ Use this directive to manipulate the DOM when your data changes.  For example:
 <!-- set values of form elements -->
 <input type="text" bind-statement-1="thisElem.value = #x" />
 <input type="checkbox" bind-statement-1="thisElem.checked = #x" />
-
-<!-- combined example -->
-<div bind-repeater-i="#todos.length"
-	bind-statement-1="thisElem.style.display = (#todos[#i].done && #hideInactive ? 'none' : 'block')"
-	bind-statement-2="thisElem.style.textDecoration = (#todos[#i].done ? 'line-through' : '')"
-	bind-statement-3="thisElem.className = (#i%2 == 0 ? 'even-row' : 'odd-row')">
-	{{#todos[#i].text}}
-</div>
 ```
 
-Note the statement-_id_ can be any string, it is there only to make the attribute name unique, as required by HTML.  You may want to use a descriptive string as the _id_, for example: `bind-statement-hide-inactive` or `bind-statement-strike-done`.
+Note multiple statements can be placed on the same element, but each must have a different _id_.  The statement-_id_ can be any string.  Here we use numbers, but you may want to use a descriptive string such as: `bind-statement-set-visible` or `bind-statement-toggle-active`.
+
+http://jsfiddle.net/wxeh7jgh/
