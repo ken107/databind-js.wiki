@@ -1,6 +1,6 @@
-A __binding statement__ is a JavaScript statement that contains one or more __binding sources__.  A binding statement is evaluated once immediately, and then reevaluated whenever there is a change to the data referenced by its binding sources.
+A __binding statement__ is a JavaScript statement that contains one or more __binding sources__.  A binding statement is evaluated once immediately, and then reevaluated whenever there is a change in the data it references.
 
-The binding statement is typically used for dynamic DOM manipulation.
+The binding statement is typically used for DOM manipulation.
 ```html
 <!-- set visibility -->
 <div bind-statement-1="thisElem.style.display = (#x ? 'block' : 'none')"></div>
