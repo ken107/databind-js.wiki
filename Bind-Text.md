@@ -1,9 +1,9 @@
-Put your binding expression inside double curly braces and use it in the text content of any element.
+Put your **binding expression** inside double curly braces and insert it in the text content of any element.
 ```html
 <div>Hello, {{#user.name}}!</div>
 ```
 
-A _binding expression_ may contain one or more _binding sources_.  For example, the following expression contains two binding sources:
+A binding expression can contain one or more **binding sources**.  For example, the following expression contains two binding sources:
 ```html
 <div>{{#user.lastName + ", " + #user.firstName}}</div>
 ```
