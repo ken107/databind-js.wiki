@@ -8,4 +8,4 @@ Define a variable whose value is bound to an expression. The variable is availab
 </div>
 ```
 
-> Note: Variables declared on the same element cannot refer to each other (because HTML attributes are unordered). Therefore, we added a special `bind-var0-` directive that will be processed before `bind-var-`. When you find yourself needing to declare variables that depend on other variables on the same element, use `bind-var0-`.
+> Note: Variables declared on the same element cannot refer to each other (because HTML attributes are unordered). Therefore, we introduce a `bind-var2-` directive to declare variables that can reference those defined by `bind-var-` (on the same element).
